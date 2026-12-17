@@ -1,0 +1,12 @@
+{
+  "name": "SAT Academy",
+  "short_name": "SAT Academy",
+  "description": "Digital SAT tayyorgarlik platformasi",
+  "lang": "uz",
+  "start_url": "/index.html?source=installed",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#101a2e",
+  "icons": [{"src": "/icons/sat-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}
