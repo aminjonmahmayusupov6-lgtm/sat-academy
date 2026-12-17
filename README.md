@@ -1,19 +1,27 @@
 # SAT Academy
 
-SAT Academy — o‘zbek tilida Digital SAT formatiga mos tayyorgarlik platformasi.
+SAT Academy — Digital SAT tayyorgarligi uchun mustaqil ta'lim platformasi.
 
-## Reja
-- Digital SAT Math va Reading & Writing mashqlari
-- Imtihon rejimi, taymer va modul navigatsiyasi
-- Savollarni belgilash va javoblarni ko‘rib chiqish
-- Natijalar, mavzular bo‘yicha tahlil va tushuntirishlar
-- Telefon va kompyuterga mos professional veb-interfeys
-
-## Muhim eslatma
-SAT Academy mustaqil tayyorgarlik loyihasidir; College Board bilan bog‘liq yoki rasmiy SAT mahsuloti emas. O‘zbekcha tarjimalar norasmiy. Rasmiy ochiq materiallardan foydalanishda ularning shartlariga rioya qilinadi, boshqa mashqlar original SAT-uslubida tuziladi.
+## Hozirgi versiya
+- Responsive ko'p sahifali website: bosh sahifa, kurslar, mashqlar, sinov markazi, o'quvchi kabineti, materiallar, universitetlar/grantlar, tariflar, loyiha haqida va kirish sahifasi.
+- SAT Math va Reading & Writing bo'yicha original o'quv savollari, javob tekshirish va izohlar.
+- Natijalarni brauzerning localStorage xotirasida saqlash.
+- Mobil va desktop ekranlariga mos dizayn.
+- Express server va /health endpoint.
 
 ## Ishga tushirish
 ```bash
 npm install
 npm start
-```
+``
+Server `PORT` environment variable'dan port oladi (default: 3000).
+
+## Render sozlamalari
+- Runtime: Node
+- Build command: `npm install`
+- Start command: `npm start`
+
+## Muhim cheklovlar
+Bu hozircha kengaytirilgan frontend MVP. Hali server-side ro'yxatdan o'tish/kirish, PostgreSQL, admin paneli, cloud sinxronlash, to'liq 98 savolli test banki, modul adaptivligi va rasmiy SAT balliga kalibrlangan scoring mavjud emas. Saytdagi savollar original mashq savollari bo'lib, College Board savollarining nusxasi emas. Natijalar rasmiy SAT balli hisoblanmaydi.
+
+SAT Academy College Board bilan bog'liq yoki u tomonidan tasdiqlangan platforma emas.
